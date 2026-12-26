@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from "react";
 import Tours from "./components/Tours";
 import Loading from "./components/Loading";
-import "./App.css";
+import "../styles/App.css";
 
 const url = "https://course-api.com/react-tours-project";
 
